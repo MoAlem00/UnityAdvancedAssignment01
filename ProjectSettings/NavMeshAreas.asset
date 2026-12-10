@@ -16,7 +16,7 @@ NavMeshProjectSettings:
   - name: Hill
     cost: 6
   - name: Fire
-    cost: 10
+    cost: 20
   - name: 
     cost: 1
   - name: 
