@@ -1,15 +1,11 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.AI;
 
+//this script should only do input only: raycasts from the camera on left click and calls NavCharacter.MoveTo the NavCharacter do the moving.
+//script should be replaced or renamed to PlayerInput/InputManager.
 public class MoveToClickPoint : MonoBehaviour
 {
-    NavMeshAgent agent;
-
-    void Start()
-    {
-        agent = GetComponent<NavMeshAgent>();
-    }
+    [SerializeField] private NavCharacter character;
 
     void Update()
     {
@@ -20,7 +16,7 @@ public class MoveToClickPoint : MonoBehaviour
 
             if (Physics.Raycast(Camera.main.ScreenPointToRay(mouse.position.ReadValue()), out hit, 100))
             {
-                agent.destination = hit.point;
+                character.MoveTo(hit.point);
             }
         }
     }
