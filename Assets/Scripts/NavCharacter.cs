@@ -7,7 +7,7 @@ public class NavCharacter : MonoBehaviour
 {
     [SerializeField] private AgentProfile profile;
     [SerializeField] private NavMeshAgent agent;
-    public event Action<NavCharacter> OnDestinationReached; //raised once on arrival. UI subscribe to this.
+    public static event Action<NavCharacter> OnDestinationReached; //raised once on arrival. UI subscribe to this.
     private bool arrived = true;
     
     public NavMeshAgent Agent => agent;
