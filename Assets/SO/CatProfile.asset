@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: CatProfile
   m_EditorClassIdentifier: Assembly-CSharp::AgentProfile
   agentName: Cat
-  speed: 8
+  speed: 1
   acceleration: 8
-  angularSpeed: 150
+  angularSpeed: 720
   areaCosts:
   - areaName: Mud
     cost: 3
