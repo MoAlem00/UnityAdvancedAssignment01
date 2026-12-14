@@ -3,10 +3,11 @@ using UnityEngine;
 using UnityEngine.AI;
 
 [RequireComponent(typeof(NavMeshAgent))]
-public class NavCharacter : MonoBehaviour
+public class NavCharacter : MonoBehaviour, ISelectable
 {
     [SerializeField] private AgentProfile profile;
     [SerializeField] private NavMeshAgent agent;
+    [SerializeField] private GameObject selectionHighlight;
     public static event Action<NavCharacter> OnDestinationReached; //raised once on arrival. UI subscribe to this.
     private bool arrived = true;
     
@@ -56,10 +57,21 @@ public class NavCharacter : MonoBehaviour
         }
     }
 
-    public void MoveTo(Vector3 destination) //Send the character to a world position. Input and GameFlow call this
+    public void MoveTo(Vector3 destination) //Send the character to a world position. Input calls this
     {
         agent.SetDestination(destination);
         arrived = false;
     }
-    
+
+    public void Select()
+    {
+        Debug.Log("Selected");
+        selectionHighlight.SetActive(true);
+    }
+
+    public void Deselect()
+    {
+        Debug.Log("Deselected");
+        selectionHighlight.SetActive(false);
+    }
 }
