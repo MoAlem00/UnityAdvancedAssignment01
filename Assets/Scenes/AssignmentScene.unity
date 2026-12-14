@@ -243,7 +243,7 @@ GameObject:
   - component: {fileID: 57605400}
   - component: {fileID: 57605399}
   - component: {fileID: 57605398}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Plane
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1281,7 +1281,7 @@ GameObject:
   - component: {fileID: 770128482}
   - component: {fileID: 770128481}
   - component: {fileID: 770128484}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Hill
   m_TagString: Untagged
   m_Icon: {fileID: 3936346786652291628, guid: 0000000000000000d000000000000000, type: 0}
@@ -1739,7 +1739,7 @@ GameObject:
   - component: {fileID: 1223781666}
   - component: {fileID: 1223781665}
   - component: {fileID: 1223781668}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Fire 1
   m_TagString: Untagged
   m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
@@ -2328,7 +2328,7 @@ GameObject:
   - component: {fileID: 1881597352}
   - component: {fileID: 1881597351}
   - component: {fileID: 1881597354}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mud
   m_TagString: Untagged
   m_Icon: {fileID: -1412012063857583412, guid: 0000000000000000d000000000000000, type: 0}
@@ -2461,7 +2461,7 @@ GameObject:
   - component: {fileID: 2052357805}
   - component: {fileID: 2052357804}
   - component: {fileID: 2052357803}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Fire 2
   m_TagString: Untagged
   m_Icon: {fileID: 2974397684917235467, guid: 0000000000000000d000000000000000, type: 0}
